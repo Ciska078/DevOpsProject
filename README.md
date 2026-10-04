@@ -1,2 +1,86 @@
 # DevOpsProject
-This Repository contains practical work for the DevOps Module
+
+This Repository contains practical work for the DevOps Module.
+
+
+
+# Team Members
+
+Developer: Ciska Jongeneel 
+
+
+
+# Social Contract
+
+The Agile Methodology will be used throughout this project. 
+
+
+
+# Meetings
+
+* Every Wednesday at 11.30 practical and lecture classes will be attended. 
+* If I am unable to attend an email must be sent to the lecturer.
+* Notes must be taken during class to record information and tasks.
+
+
+
+# Communication
+
+* Communication during class times.
+* Email the lecturer if necessary. 
+
+
+
+# Agile Way of Working
+
+* Create a project schedule, which includes personal deadlines.
+* Break down tasks into manageable chunks.
+* Prioritise features from most to least important.
+* Divide tasks into sprints.
+* Create user story boards.
+* Update the scrum board based on progress.
+* Work to complete a feature, then move on to the next.
+* Introduce and adapt to project changes when necessary.
+* All practical work including features and bugfixes must be committed to the repository using GitHub. These Commits must contain clear messages.
+* Each sprint will be completed before the deadline. 
+* At the end of each sprint, reflect on what went well and what could have been done better. 
+* Ask for help if needed.
+
+
+
+
+
+
+
+# Estimating Story Points
+
+The Fibonacci sequence will be used to estimate the complexity of each user story. Story points will consist of 1,2,3,5,8. The least complex task will be assigned 1 and the most complex will be assigned 8. The rating can be adjusted after each sprint to reflect the change of complexity.  
+
+
+
+# Definition of Ready
+
+* User requirements are clearly defined. 
+* User stories have been assigned story points.
+* Potential risks are identified.
+* Acceptance criteria is defined.
+
+
+
+# Definition of Done
+
+* User requirements have been implemented
+* Deployment has been thoroughly tested.
+* Branches have been merged into the Main branch.
+* The project is successfully deployed.
+
+
+
+
+
+
+
+
+
+
+
