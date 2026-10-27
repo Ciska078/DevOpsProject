@@ -1,21 +1,18 @@
-﻿using System.Net.NetworkInformation;
-
-class Program
+﻿public class Program
 {
-    static void Main()
+    public static void Main()
     {
         Console.WriteLine("Welcome to the ATM system!");
 
         PinCheck();
     }
-    static void PinCheck()
+    public static void PinCheck()
     {
-        int pin = 1234;
 
         Console.WriteLine("Enter your PIN number: ");
         int.TryParse(Console.ReadLine(), out int enteredPin);
 
-        if (enteredPin == pin)
+        if (IsCorrectPin(enteredPin))
         {
             Console.WriteLine("Your PIN number is correct");
         }
@@ -23,6 +20,12 @@ class Program
         {
             Console.WriteLine("Error: Incorrect PIN entered");
         }
+    }
+    public static bool IsCorrectPin(int enteredPin)
+    {
+        int pin = 1234;
+
+        return enteredPin == pin;
     }
 
 }

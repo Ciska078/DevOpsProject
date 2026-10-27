@@ -5,6 +5,8 @@ VisualStudioVersion = 17.14.36915.13 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ATMSystem", "ATMSystem.csproj", "{7104E491-F982-4674-803B-3CB4B7BE734D}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ATMSystem.Tests", "..\ATMSystem.Tests\ATMSystem.Tests.csproj", "{A6A67291-FB2B-48F9-8714-025DE490758A}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +17,10 @@ Global
 		{7104E491-F982-4674-803B-3CB4B7BE734D}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{7104E491-F982-4674-803B-3CB4B7BE734D}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{7104E491-F982-4674-803B-3CB4B7BE734D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A6A67291-FB2B-48F9-8714-025DE490758A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A6A67291-FB2B-48F9-8714-025DE490758A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A6A67291-FB2B-48F9-8714-025DE490758A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A6A67291-FB2B-48F9-8714-025DE490758A}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
