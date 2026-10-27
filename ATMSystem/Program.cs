@@ -19,6 +19,10 @@ class Program
         {
             Console.WriteLine("Your PIN number is correct");
         }
+        else
+        {
+            Console.WriteLine("Error: Incorrect PIN entered");
+        }
     }
 
 }
