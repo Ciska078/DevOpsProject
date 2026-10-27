@@ -12,7 +12,8 @@ Developer: Ciska Jongeneel
 
 # Social Contract
 
-The Agile Methodology will be used throughout this project. 
+* C# in Visual Studio 
+* The Agile Methodology will be used throughout this project. 
 
 
 
@@ -54,7 +55,7 @@ The Agile Methodology will be used throughout this project.
 
 # Estimating Story Points
 
-The Fibonacci sequence will be used to estimate the complexity of each user story. Story points will consist of 1,2,3,5,8. The least complex task will be assigned 1 and the most complex will be assigned 8. The rating can be adjusted after each sprint to reflect the change of complexity.  
+The Fibonacci sequence will be used to estimate the complexity of each user story. Story points will consist of 1,2,3,5. The least complex task will be assigned 1 and the most complex will be assigned 5. The rating can be adjusted after each sprint to reflect the change of complexity.  
 
 
 
@@ -74,6 +75,11 @@ The Fibonacci sequence will be used to estimate the complexity of each user stor
 * Branches have been merged into the Main branch.
 * The project is successfully deployed.
 
+
+
+# Branching Strategy
+
+GitHub Flow is used as the branching strategy for this project. As this is a single-developer project, a separate developer branch would add unnecessary complexity. Instead, this branching strategy allows each feature to be developed on a separate feature branch, e.g. feature/testing-branch. These branches are merged into the main branch through a pull request. 
 
 
 
