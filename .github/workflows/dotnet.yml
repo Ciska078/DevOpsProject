@@ -1,0 +1,37 @@
+# This workflow will build a .NET project
+# For more information see: https://docs.github.com/en/actions/automating-builds-and-tests/building-and-testing-net
+
+name: .NET
+
+on:
+  push:
+    branches: [ "main", "feature/authentication" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build:
+
+    runs-on: ubuntu-latest
+
+    steps:
+    - uses: actions/checkout@v6
+    - name: Setup .NET
+      uses: actions/setup-dotnet@v6
+      with:
+        dotnet-version: 9.0.x
+    - name: Prepare Restore dependencies
+      run: dotnet restore ATMSystem.Tests/ATMSystem.Tests.csproj
+    - name: Build
+      run: dotnet build ATMSystem/ATMSystem.csproj --no-restore
+    - name: Test
+      run: dotnet test ATMSystem.Tests/ATMSystem.Tests.csproj --no-restore --verbosity normal
+    - name: Package Publish with dotnet
+      run: dotnet publish ATMSystem/ATMSystem.csproj --configuration Release --output ./drop
+    - name: Deploy Upload Artifact
+      uses: actions/upload-artifact@v6
+      with:
+        name: ATMSystem
+        path: ./drop/
+    - name: Test
+      run: dotnet test --no-build --verbosity normal
