@@ -83,6 +83,18 @@ GitHub Flow is used as the branching strategy for this project. As this is a sin
 
 
 
+# WorkFlow
+
+The workflow was implemented in dotnet (.NET), using a workflow dotnet template. Prepare, build, test, package, and deploy were added to the template. The workflow runs when changes are pushed to main branch or the features/authentication branch. These include the unit tests IsValidPin_ReturnTrue and IsValidPin_ReturnFalse on the features/authentication branch.
+
+* Prepare: by fetching all dependencies
+* Build: compiles files for execution
+* Test: Run the units tests
+* Package: publish the package for use in a drop folder
+* Deploy: uploads the files
+
+
+
 
 
 
