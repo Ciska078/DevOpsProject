@@ -427,3 +427,10 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+
+# Environment and secrets.
+.env
+.env.local
+config/secrets.json
+*.pem
+*.key
