@@ -49,10 +49,6 @@ Developer: Ciska Jongeneel
 
 
 
-
-
-
-
 # Estimating Story Points
 
 The Fibonacci sequence will be used to estimate the complexity of each user story. Story points will consist of 1,2,3,5. The least complex task will be assigned 1 and the most complex will be assigned 5. The rating can be adjusted after each sprint to reflect the change of complexity.  
@@ -92,6 +88,17 @@ The workflow was implemented in dotnet (.NET), using a workflow dotnet template.
 * Test: Run the units tests
 * Package: publish the package for use in a drop folder
 * Deploy: uploads the files
+
+
+
+# Security Measures
+Dependabot Alerts are enabled to monitor .NET dependencies for security vulnerabilities and will provide these alerts when vulnerabilities are identified. A dependabot.yml file was added and configured to scan the project dependencies weekly on Wednesdays. 
+
+The .gitignore file is updated to exclude environment and security files from being committed to the repository. 
+
+## Owasp Code Security 
+In the features/pin-owasp branch the IsCorrectPin method was updated with regular expressions to ensure that the pin number contains exactly four digits. Error handling was already configured with messages displayed to inform the user whether then PIN entered is correct or incorrect. 
+
 
 
 
