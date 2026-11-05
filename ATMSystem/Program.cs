@@ -1,4 +1,6 @@
-﻿public class Program
+﻿using System.Text.RegularExpressions;
+
+public class Program
 {
     public static void Main()
     {
@@ -23,9 +25,15 @@
     }
     public static bool IsCorrectPin(int enteredPin)
     {
+        string pattern = @"^\d{4}$";
         int pin = 1234;
 
-        return enteredPin == pin;
+        if(Regex.IsMatch(enteredPin.ToString(), pattern))
+        {
+            return enteredPin == pin;
+        }
+
+        return false;
     }
 
 }
