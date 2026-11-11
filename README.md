@@ -96,8 +96,16 @@ Dependabot Alerts are enabled to monitor .NET dependencies for security vulnerab
 
 The .gitignore file is updated to exclude environment and security files from being committed to the repository. 
 
-## Owasp Code Security 
+# Owasp Code Security 
 In the features/pin-owasp branch the IsCorrectPin method was updated with regular expressions to ensure that the pin number contains exactly four digits. Error handling was already configured with messages displayed to inform the user whether then PIN entered is correct or incorrect. 
+
+
+
+# SBOM
+An automated SBOM workflow was created to track and create an updated inventory list of project dependencies. The workflow automates this security feature by running automatically when changes are pushed to the main branch.
+
+The SBOM is generated in SPDX JSON format, which is the standard format for SBOM artefacts representing the current updated dependency inventory. 
+
 
 
 
