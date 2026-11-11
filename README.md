@@ -104,7 +104,7 @@ In the features/pin-owasp branch the IsCorrectPin method was updated with regula
 # SBOM
 An automated SBOM workflow was created to track and create an updated inventory list of project dependencies. The workflow automates this security feature by running automatically when changes are pushed to the main branch.
 
-The SBOM is generated in SPDX JSON format, which is the standard format for SBOM artefacts representing the current updated dependency inventory. 
+The SBOM is generated in SPDX JSON format, which is the standard format for SBOM artefacts representing the current updated dependency inventory. Dependabot will then scan these dependencies for vulnerabilities. 
 
 
 
