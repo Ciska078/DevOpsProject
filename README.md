@@ -108,6 +108,11 @@ The SBOM is generated in SPDX JSON format, which is the standard format for SBOM
 
 
 
+# Auto-Document
+XML documentation comments were used within the C# code to describe the functionality of the class and its methods. The /// syntax was used including tags such as <summary>, <param> and <returns> to provide detailed descriptions and ensure readability for anyone accessing or reviewing the code. 
+
+
+
 
 
 
