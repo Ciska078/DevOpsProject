@@ -25,7 +25,10 @@ jobs:
     - name: Build
       run: dotnet build ATMSystem/ATMSystem.csproj --no-restore
     - name: Test
-      run: dotnet test ATMSystem.Tests/ATMSystem.Tests.csproj --no-restore --verbosity normal
+      run: |
+        echo "::debug::Start Running Unit Tests"
+        dotnet test ATMSystem.Tests/ATMSystem.Tests.csproj --no-restore --verbosity normal
+        echo "::notice::All unit tests are completed"
     - name: Package Publish with dotnet
       run: dotnet publish ATMSystem/ATMSystem.csproj --configuration Release --output ./drop
     - name: Deploy Upload Artifact
