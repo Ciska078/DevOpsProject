@@ -109,10 +109,18 @@ The SBOM is generated in SPDX JSON format, which is the standard format for SBOM
 
 
 # Auto-Document
-XML documentation comments were used within the C# code to describe the functionality of the class and its methods. The /// syntax was used including tags such as <summary>, <param> and <returns> to provide detailed descriptions and ensure readability for anyone accessing or reviewing the code. 
+XML documentation comments were used within the C# code to describe the functionality of the class and its methods. The /// syntax was used including tags such as `<summary>`, `<param>` and `<returns>` to provide detailed descriptions and ensure readability for anyone accessing or reviewing the code. 
 
 
 
+# Logging 
+Logging provides real-time visibility into system performance and processes, enabling effective troubleshooting. Logs identify process events, which allows developers to identity errors and behaviour as these occur. 
+
+C# Logging records events and potential errors during program execution. Logging messages includes identifying when the application starts and the behaviour of the system when the user enters their PIN number. 
+
+Debug Logging is enabled to provide additional log files containing information about how the GitHub Actions runner performs its tasks. These identify performance and troubleshooting errors within workflows such as the automated SBOM and unit tests. 
+
+Workflow Command for GitHub actions were added to the dotnet.yml file. This includes a debug command indicating when unit testing begins and a notice command indicating when all unit tests have been completed. This was verified by rerunning all the workflows and viewing these log messages in the Test section of the Build task.  
 
 
 
