@@ -124,6 +124,14 @@ Workflow Command for GitHub actions were added to the dotnet.yml file. This incl
 
 
 
+# Code Analysis
+SonarLint was enabled to perform code static code analysis and identify code quality issues. The warnings displayed in the error list were resolved.
+The following steps were taken:
+
+  1.	Moved the Program class into a namespace.
+  2.	Added xml summary between namespace and program to describe the purpose of the system.
+  3.	Added static keyword to the Program.
+  4.	Removed all warnings from the error list.
 
 
 
