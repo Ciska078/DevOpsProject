@@ -1,4 +1,6 @@
 ﻿using System.Text.RegularExpressions;
+using Microsoft.Extensions.Logging;
+using Microsoft.Extensions.Logging.Console;
 
 /// <summary>
 /// Represents an ATM system and PIN number authentication
@@ -12,16 +14,22 @@ public class Program
     /// </summary>
     public static void Main()
     {
+
+        using ILoggerFactory factory = LoggerFactory.Create(builder => builder.AddConsole());
+        ILogger logger = factory.CreateLogger<Program>();
+
+        logger.LogInformation("ATM system started");
+
         Console.WriteLine("Welcome to the ATM system!");
 
-        PinCheck();
+        PinCheck(logger);
     }
 
     /// <summary>
     /// Prompt the user to enter their PIN number
     /// Check wether the entered number is correct and display messages
     /// </summary>
-    public static void PinCheck()
+    public static void PinCheck(ILogger logger)
     {
 
         Console.WriteLine("Enter your PIN number: ");
@@ -30,10 +38,12 @@ public class Program
         if (IsCorrectPin(enteredPin))
         {
             Console.WriteLine("Your PIN number is correct");
+            logger.LogInformation("PIN authentication successful");
         }
         else
         {
             Console.WriteLine("Error: Incorrect PIN entered");
+            logger.LogWarning("PIN authentication failed");
         }
     }
 
